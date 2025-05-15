@@ -1,4 +1,4 @@
-## Topics for Interns to Study: *Component Architecture*
+## Topics to Study: *Component Architecture*
 
 ### 1. **Introduction to Component-Based Architecture**
 
