@@ -1,4 +1,4 @@
-## Topics for Interns to Study: *GitHub Actions & CI/CD*
+## Topics to Study: *GitHub Actions & CI/CD*
 
 
 ### **Introduction to CI/CD**
