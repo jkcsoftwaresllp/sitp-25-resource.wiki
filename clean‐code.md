@@ -1,4 +1,4 @@
-## Topics for Interns to Study: *Clean Code Principles*
+## Topics to Study: *Clean Code Principles*
 
 
 ### **Fundamentals of Clean Code**
