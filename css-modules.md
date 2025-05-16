@@ -1,4 +1,4 @@
-## Topics for Interns to Study: *CSS (Cascading Style Sheets)*
+## Topics to Study: *CSS (Cascading Style Sheets)*
 
 ### **Beginner Level**
 
