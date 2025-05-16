@@ -1,4 +1,4 @@
-## Topics for Interns to Study: *API Design & REST Principles*
+## Topics to Study: *API Design & REST Principles*
 
 ---
 
