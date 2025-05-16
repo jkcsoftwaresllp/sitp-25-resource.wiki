@@ -1,4 +1,4 @@
-## Topics for Interns to Study: *Asynchronous JavaScript*
+## Topics to Study: *Asynchronous JavaScript*
 
 ### **Foundations of Asynchronous Programming**
 
