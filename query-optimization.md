@@ -1,6 +1,5 @@
 ## Topics for Interns to Study: *Query Optimization & Indexing*
 
----
 
 ### **Understanding Performance Basics**
 
