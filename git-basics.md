@@ -1,6 +1,5 @@
 ## Topics to Study: *Git Fundamentals*
 
----
 
 ### **Getting Started with Git**
 
