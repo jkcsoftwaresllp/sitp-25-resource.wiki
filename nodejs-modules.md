@@ -1,4 +1,4 @@
-## Topics for Interns to Study: *Modular Architecture*
+## Topics to Study: *Modular Architecture*
 
 ### **Core Concepts**
 
