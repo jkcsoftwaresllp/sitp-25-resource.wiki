@@ -1,7 +1,6 @@
 
 ## Topics to Study: *Git Branching*
 
----
 
 ### **Basics of Branching**
 
