@@ -1,4 +1,4 @@
-## 🛠️ Topics to Study: *MySQL with Node.js*
+## Topics to Study: *MySQL with Node.js*
 
 
 ### **Getting Started**
