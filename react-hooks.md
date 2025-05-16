@@ -1,4 +1,4 @@
-## Topics for Interns to Study: *State Management & Hooks (React)*
+## Topics to Study: *State Management & Hooks (React)*
 
 ### **Foundational Topics**
 
