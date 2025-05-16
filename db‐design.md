@@ -1,4 +1,4 @@
-## Topics for Interns to Study: *Database Design & Normalization*
+## Topics to Study: *Database Design & Normalization*
 
 
 ### **Introduction to Databases**
