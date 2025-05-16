@@ -1,4 +1,4 @@
-## Topics for Interns to Study: *User-Centered Design Principles*
+## Topics to Study: *User-Centered Design Principles*
 
 ### 1. **Fundamentals of UCD**
 
