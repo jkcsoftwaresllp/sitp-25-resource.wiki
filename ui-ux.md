@@ -8,7 +8,7 @@
 * What is UI vs UX? (Difference + real examples)
 * The design process: Empathize → Define → Ideate → Prototype → Test
 * Design Thinking principles
-* Popular tools overview: Figma, Adobe XD, Sketch
+* Popular tools overview: Figma
 * Types of user interfaces (Web, Mobile, Desktop, Voice)
 
 > **Task:** Analyze 2-3 popular apps (e.g., Swiggy, Zomato, Netflix) — identify what you like/dislike in UI & UX
